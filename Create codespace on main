@@ -28,5 +28,13 @@ Proof of Stake
 
 ## Goal
 Create a secure global digital asset network.
-save
-pwd
+/workspaces/origin-ledger runcd blockchain/nodecargo new olc-nodecd olc-nodeblockchain
+└── node
+    └── olc-node
+        ├── Cargo.toml
+        └── src
+            └── main.rs
+src/main.rs fn main() {
+    println!("Origin Ledger Node Starting...");
+    println!("Trademark Coin (OLC) Blockchain v0.1");
+}
