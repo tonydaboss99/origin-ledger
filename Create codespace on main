@@ -1,0 +1,2 @@
+mkdir blockchain wallet explorer ai docs website whitepaper
+mkdir -p blockchain/nodetouch docs/origin-ledger-spec.mdtouch README.md
