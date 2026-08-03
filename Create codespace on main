@@ -1,1 +1,31 @@
-mkdir blockchain wallet explorer ai docs website whitepapermkdir -p blockchain/nodetouch docs/origin-ledger-spec.mdtouch README.md
+origin-ledger
+
+├── README.md
+├── blockchain
+│   └── node
+├── wallet
+├── explorer
+├── ai
+├── docs
+│   └── origin-ledger-spec.md
+├── website
+└── whitepaper docs/origin-ledger-spec.md# Origin Ledger Specification
+
+## Project
+Origin Ledger
+
+## Cryptocurrency
+Trademark Coin
+
+## Symbol
+OLC
+
+## Vision
+A decentralized, AI-enhanced blockchain ecosystem.
+
+## Consensus
+Proof of Stake
+
+## Goal
+Create a secure global digital asset network.
+save
